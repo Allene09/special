@@ -1,4 +1,4 @@
-/* Honey & Allene — 5th Monthsary Website Script (Pink Theme + Taylor Swift Daylight Music Edition) */
+/* Honey & Allene — 5th Monthsary Website Script (Applied Real Photos & Taylor Swift Daylight Audio Edition) */
 
 // 1. Countdown Target Date (August 24, 2026 00:00:00)
 var TARGET_DATE = new Date("2026-08-24T00:00:00");
@@ -149,7 +149,7 @@ function initLoveQuiz() {
   });
 }
 
-/* Taylor Swift - Daylight Audio Player & Synthesized Piano Arrangement */
+/* Taylor Swift - Daylight Real Audio Song Player */
 function initMusicBox() {
   var musicBtn = document.getElementById("music-btn");
   var musicLabel = document.getElementById("music-label");
@@ -157,118 +157,27 @@ function initMusicBox() {
   var bgAudio = document.getElementById("bg-music");
   if (!musicBtn) return;
 
-  var audioCtx = null;
   var isPlaying = false;
-  var timerId = null;
-
-  // Taylor Swift - Daylight Chorus & Intro Piano Note Frequencies (Hz)
-  // "I wanna be defined by the things that I love... Step into the daylight"
-  var daylightMelody = [
-    { note: 659.25, duration: 420 }, // E5
-    { note: 783.99, duration: 420 }, // G5
-    { note: 880.00, duration: 650 }, // A5
-    { note: 783.99, duration: 420 }, // G5
-    { note: 659.25, duration: 420 }, // E5
-    { note: 587.33, duration: 420 }, // D5
-    { note: 523.25, duration: 850 }, // C5
-
-    { note: 659.25, duration: 420 }, // E5
-    { note: 783.99, duration: 420 }, // G5
-    { note: 880.00, duration: 650 }, // A5
-    { note: 1046.50, duration: 420 },// C6
-    { note: 987.77, duration: 420 }, // B5
-    { note: 880.00, duration: 420 }, // A5
-    { note: 783.99, duration: 850 }, // G5
-
-    { note: 659.25, duration: 420 }, // E5
-    { note: 783.99, duration: 420 }, // G5
-    { note: 880.00, duration: 650 }, // A5
-    { note: 783.99, duration: 420 }, // G5
-    { note: 659.25, duration: 420 }, // E5
-    { note: 587.33, duration: 420 }, // D5
-    { note: 523.25, duration: 850 }, // C5
-
-    { note: 523.25, duration: 420 }, // C5
-    { note: 1046.50, duration: 420 },// C6
-    { note: 987.77, duration: 420 }, // B5
-    { note: 880.00, duration: 420 }, // A5
-    { note: 783.99, duration: 650 }, // G5
-    { note: 659.25, duration: 420 }, // E5
-    { note: 698.46, duration: 420 }, // F5
-    { note: 783.99, duration: 420 }, // G5
-    { note: 523.25, duration: 1100 } // C5
-  ];
-
-  function playPianoNote(freq, dur) {
-    if (!audioCtx) return;
-    try {
-      var osc = audioCtx.createOscillator();
-      var gain = audioCtx.createGain();
-
-      osc.type = "triangle"; // Warm soft piano tone
-      osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
-
-      gain.gain.setValueAtTime(0.35, audioCtx.currentTime);
-      gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + (dur / 1000) * 1.6);
-
-      osc.connect(gain);
-      gain.connect(audioCtx.destination);
-
-      osc.start();
-      osc.stop(audioCtx.currentTime + (dur / 1000) * 1.6);
-    } catch (e) {
-      console.warn("Audio Error:", e);
-    }
-  }
-
-  function startDaylightSynth() {
-    if (!audioCtx) {
-      audioCtx = new (window.AudioContext || window.webkitAudioContext)();
-    }
-    if (audioCtx.state === "suspended") {
-      audioCtx.resume();
-    }
-
-    var step = 0;
-    function nextNote() {
-      if (!isPlaying) return;
-      var item = daylightMelody[step % daylightMelody.length];
-      playPianoNote(item.note, item.duration);
-      step++;
-      timerId = setTimeout(nextNote, item.duration);
-    }
-    nextNote();
-  }
-
-  function stopDaylightSynth() {
-    if (timerId) clearTimeout(timerId);
-    timerId = null;
-  }
 
   musicBtn.addEventListener("click", function () {
     isPlaying = !isPlaying;
     if (isPlaying) {
-      if (bgAudio && bgAudio.src) {
-        bgAudio.play().then(function () {
-          musicLabel.textContent = "Daylight Playing 💖";
-          musicIcon.textContent = "🌸";
-          spawnHearts(window.innerWidth - 100, 50, 10);
-        }).catch(function () {
-          // If mp3 file not found or blocked by browser, play synthesized Daylight melody!
-          startDaylightSynth();
-          musicLabel.textContent = "Daylight Piano 💖";
-          musicIcon.textContent = "🌸";
-          spawnHearts(window.innerWidth - 100, 50, 10);
-        });
-      } else {
-        startDaylightSynth();
-        musicLabel.textContent = "Daylight Piano 💖";
-        musicIcon.textContent = "🌸";
-        spawnHearts(window.innerWidth - 100, 50, 10);
+      if (bgAudio) {
+        var playPromise = bgAudio.play();
+        if (playPromise !== undefined) {
+          playPromise.then(function () {
+            musicLabel.textContent = "Daylight Playing 💖";
+            musicIcon.textContent = "🌸";
+            spawnHearts(window.innerWidth - 100, 50, 12);
+          }).catch(function (err) {
+            console.warn("Autoplay / Audio play error:", err);
+            musicLabel.textContent = "Tap again to Play 🎵";
+            isPlaying = false;
+          });
+        }
       }
     } else {
       if (bgAudio) bgAudio.pause();
-      stopDaylightSynth();
       musicLabel.textContent = "Daylight - Taylor Swift";
       musicIcon.textContent = "🎵";
     }
@@ -307,7 +216,7 @@ function spawnHearts(x, y, count) {
   }
 }
 
-/* Gallery Upload Preview, Synchronized Labels & Permanent LocalStorage Persistence */
+/* Gallery Upload Preview, Synchronized Labels & Permanent LocalStorage / File Persistence */
 function initGallery() {
   var inputs = document.querySelectorAll(".frame-input");
   var frames = document.querySelectorAll(".frame");

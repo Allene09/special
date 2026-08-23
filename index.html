@@ -12,8 +12,12 @@
   <!-- Floating Falling Petals & Fireflies Canvas Background -->
   <canvas id="fireflies-canvas"></canvas>
 
-  <!-- Background Music Element -->
-  <audio id="bg-music" loop src="music/daylight.mp3"></audio>
+  <!-- Background Music Element (Taylor Swift - Daylight) -->
+  <audio id="bg-music" loop preload="auto">
+    <source src="daylight.mp3" type="audio/mpeg">
+    <source src="daylight.m4a" type="audio/mp4">
+    <source src="daylight.webm" type="audio/webm">
+  </audio>
 
   <!-- Top Controls Bar -->
   <div class="top-controls">
@@ -241,12 +245,12 @@
     <!-- Gallery Section ("Moments We Kept") -->
     <section class="gallery-section reveal">
       <h2 class="section-title">Moments We Kept</h2>
-      <p class="section-subtitle">Upload your photos below — tap ✏️ to customize the exact label for each picture!</p>
+      <p class="section-subtitle">Tap any frame to view in full size — click ✏️ to edit label!</p>
       <div class="section-divider"></div>
 
       <div class="gallery-grid">
         <!-- Frame 1 -->
-        <label class="frame frame-1 has-photo" style="background-image:url(photos/1.svg)">
+        <label class="frame frame-1 has-photo" style="background-image:url(photos/photo1.jpg)">
           <input type="file" accept="image/*" class="frame-input">
           <span class="frame-plus">+</span>
           <div class="frame-overlay"></div>
@@ -257,7 +261,7 @@
         </label>
 
         <!-- Frame 2 -->
-        <label class="frame frame-2 has-photo" style="background-image:url(photos/2.svg)">
+        <label class="frame frame-2 has-photo" style="background-image:url(photos/photo2.jpg)">
           <input type="file" accept="image/*" class="frame-input">
           <span class="frame-plus">+</span>
           <div class="frame-overlay"></div>
@@ -268,7 +272,7 @@
         </label>
 
         <!-- Frame 3 -->
-        <label class="frame frame-3 has-photo" style="background-image:url(photos/3.svg)">
+        <label class="frame frame-3 has-photo" style="background-image:url(photos/photo3.jpg)">
           <input type="file" accept="image/*" class="frame-input">
           <span class="frame-plus">+</span>
           <div class="frame-overlay"></div>
@@ -279,7 +283,7 @@
         </label>
 
         <!-- Frame 4 -->
-        <label class="frame frame-4 has-photo" style="background-image:url(photos/4.svg)">
+        <label class="frame frame-4 has-photo" style="background-image:url(photos/photo4.jpg)">
           <input type="file" accept="image/*" class="frame-input">
           <span class="frame-plus">+</span>
           <div class="frame-overlay"></div>
@@ -290,7 +294,7 @@
         </label>
 
         <!-- Frame 5 -->
-        <label class="frame frame-5 has-photo" style="background-image:url(photos/5.svg)">
+        <label class="frame frame-5 has-photo" style="background-image:url(photos/photo5.jpg)">
           <input type="file" accept="image/*" class="frame-input">
           <span class="frame-plus">+</span>
           <div class="frame-overlay"></div>
@@ -301,7 +305,7 @@
         </label>
 
         <!-- Frame 6 -->
-        <label class="frame frame-6 has-photo" style="background-image:url(photos/6.svg)">
+        <label class="frame frame-6 has-photo" style="background-image:url(photos/photo6.jpg)">
           <input type="file" accept="image/*" class="frame-input">
           <span class="frame-plus">+</span>
           <div class="frame-overlay"></div>
