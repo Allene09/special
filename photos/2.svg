@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgPink2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#381026" />
+      <stop offset="100%" stop-color="#5e1a40" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bgPink2)" />
+  <ellipse cx="200" cy="240" rx="180" ry="40" fill="#290a1c" stroke="#ff6596" stroke-width="1" opacity="0.6" />
+  <!-- Pink Mugs -->
+  <rect x="140" y="170" width="45" height="50" rx="8" fill="#ff6596" />
+  <path d="M 140 180 C 125 180 125 210 140 210" fill="none" stroke="#ff6596" stroke-width="5" />
+  <ellipse cx="162.5" cy="170" rx="22.5" ry="6" fill="#ffb3ce" />
+  <path d="M 162.5 168 Q 160 166 158 168 Q 158 172 162.5 174 Q 167 172 167 168 Q 165 166 162.5 168 Z" fill="#83254e" />
+  
+  <rect x="215" y="170" width="45" height="50" rx="8" fill="#83254e" />
+  <path d="M 260 180 C 275 180 275 210 260 210" fill="none" stroke="#83254e" stroke-width="5" />
+  <ellipse cx="237.5" cy="170" rx="22.5" ry="6" fill="#ff9ebb" />
+  <path d="M 237.5 168 Q 235 166 233 168 Q 233 172 237.5 174 Q 242 172 242 168 Q 240 166 237.5 168 Z" fill="#fff0f5" />
+
+  <text x="200" y="55" font-family="'Playfair Display', serif" font-size="20" fill="#ffb3ce" text-anchor="middle" font-weight="bold">Cozy Coffee Dates</text>
+  <text x="200" y="80" font-family="'Outfit', sans-serif" font-size="13" fill="#ff9ebb" text-anchor="middle">Warm conversations &amp; sweet laughs</text>
+</svg>

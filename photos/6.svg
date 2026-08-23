@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgPink6" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a0812" />
+      <stop offset="100%" stop-color="#4d1430" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bgPink6)" />
+  <polygon points="200,90 260,125 260,195 200,230 140,195 140,125" fill="#ff6596" opacity="0.3" stroke="#ffb3ce" stroke-width="2" />
+  <polygon points="200,105 245,131 245,189 200,215 155,189 155,131" fill="#83254e" stroke="#ff6596" stroke-width="1.5" />
+  <text x="200" y="168" font-family="'Sacramento', cursive" font-size="34" fill="#ffb3ce" text-anchor="middle">5 Months</text>
+  <text x="200" y="190" font-family="'Outfit', sans-serif" font-size="12" fill="#ff9ebb" text-anchor="middle" letter-spacing="2">AND FOREVER</text>
+  <text x="200" y="50" font-family="'Playfair Display', serif" font-size="20" fill="#fff0f5" text-anchor="middle" font-weight="bold">To Many More Months</text>
+</svg>

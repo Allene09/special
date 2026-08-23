@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Honey & Allene — 5th Monthsary 💖</title>
+  <meta name="description" content="A romantic pink-themed single-page website celebrating 5 sweet months for Honey & Allene.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Floating Falling Petals & Fireflies Canvas Background -->
+  <canvas id="fireflies-canvas"></canvas>
+
+  <!-- Background Music Element -->
+  <audio id="bg-music" loop src="music/daylight.mp3"></audio>
+
+  <!-- Top Controls Bar -->
+  <div class="top-controls">
+    <button class="music-toggle-btn" id="music-btn">
+      <span id="music-icon">🎵</span> <span id="music-label">Daylight - Taylor Swift</span>
+    </button>
+  </div>
+
+  <div class="container">
+
+    <!-- Hero Section -->
+    <header class="hero reveal">
+      <div class="hero-badge">💖 5th Monthsary 💖</div>
+      <h1 class="hero-title">Happy Monthsary</h1>
+      <div class="hero-names">Honey &amp; Allene</div>
+      <p class="hero-date">August 24, 2026 • 5 Sweet Months Together</p>
+
+      <!-- Surprise Love Button -->
+      <button class="love-btn" id="love-btn">
+        <span>💖 Tap to Send Love 💖</span>
+      </button>
+
+      <!-- Countdown Timer Container -->
+      <div class="countdown-wrapper" id="countdown-wrapper">
+        <div class="countdown-grid" id="countdown-grid">
+          <div class="countdown-unit">
+            <span class="countdown-num" id="days">00</span>
+            <span class="countdown-label">Days</span>
+          </div>
+          <div class="countdown-unit">
+            <span class="countdown-num" id="hours">00</span>
+            <span class="countdown-label">Hours</span>
+          </div>
+          <div class="countdown-unit">
+            <span class="countdown-num" id="minutes">00</span>
+            <span class="countdown-label">Minutes</span>
+          </div>
+          <div class="countdown-unit">
+            <span class="countdown-num" id="seconds">00</span>
+            <span class="countdown-label">Seconds</span>
+          </div>
+        </div>
+
+        <!-- Celebratory Message (shown when target date passes) -->
+        <div class="celebration-banner" id="celebration">
+          <div class="celebration-text">Happy 5th Monthsary, Honey! 🌸✨</div>
+          <p style="color: var(--honey-light); font-size: 0.95rem;">Here's to 5 sweet months and a lifetime of love to go!</p>
+        </div>
+      </div>
+    </header>
+
+    <!-- Honeycomb Timeline Section -->
+    <section class="timeline-section reveal">
+      <h2 class="section-title">Five Months, Five Honeycombs</h2>
+      <p class="section-subtitle">Tap each cell to flip it over and unlock a memory note</p>
+      <div class="section-divider"></div>
+
+      <div class="honeycomb-grid">
+        <!-- Month 1 -->
+        <article class="cell" data-month="1">
+          <div class="cell-inner">
+            <div class="cell-front">
+              <span class="cell-badge">Month 01</span>
+              <div class="cell-icon">🌸</div>
+              <span class="cell-hint">Tap to Flip</span>
+            </div>
+            <div class="cell-back">
+              <h3 class="cell-heading">Month 1: The Spark</h3>
+              <p>Where it all began. Nervous smiles, endless late-night chats, and realizing that everything feels warmer with you.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Month 2 -->
+        <article class="cell" data-month="2">
+          <div class="cell-inner">
+            <div class="cell-front">
+              <span class="cell-badge">Month 02</span>
+              <div class="cell-icon">💖</div>
+              <span class="cell-hint">Tap to Flip</span>
+            </div>
+            <div class="cell-back">
+              <h3 class="cell-heading">Month 2: Growing Closer</h3>
+              <p>Learning all your favorite things, inside jokes that make us laugh till our cheeks hurt, and finding our cozy rhythm.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Month 3 -->
+        <article class="cell" data-month="3">
+          <div class="cell-inner">
+            <div class="cell-front">
+              <span class="cell-badge">Month 03</span>
+              <div class="cell-icon">✨</div>
+              <span class="cell-hint">Tap to Flip</span>
+            </div>
+            <div class="cell-back">
+              <h3 class="cell-heading">Month 3: Sweet Harmony</h3>
+              <p>Three months of holding hands and knowing that no matter how chaotic the world gets, you are my safe haven.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Month 4 -->
+        <article class="cell" data-month="4">
+          <div class="cell-inner">
+            <div class="cell-front">
+              <span class="cell-badge">Month 04</span>
+              <div class="cell-icon">☕</div>
+              <span class="cell-hint">Tap to Flip</span>
+            </div>
+            <div class="cell-back">
+              <h3 class="cell-heading">Month 4: Little Moments</h3>
+              <p>Quiet coffee dates, simple conversations, and realizing the best parts of my days are the ones spent with you.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Month 5 -->
+        <article class="cell" data-month="5">
+          <div class="cell-inner">
+            <div class="cell-front">
+              <span class="cell-badge">Month 05</span>
+              <div class="cell-icon">🍯</div>
+              <span class="cell-hint">Tap to Flip</span>
+            </div>
+            <div class="cell-back">
+              <h3 class="cell-heading">Month 5: Happy Monthsary!</h3>
+              <p>Five beautiful months of loving you. Thank you for bringing so much sweetness, light, and joy into my life, Honey.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Month 6 / Forever -->
+        <article class="cell" data-month="6">
+          <div class="cell-inner">
+            <div class="cell-front">
+              <span class="cell-badge">Forever</span>
+              <div class="cell-icon">🚀</div>
+              <span class="cell-hint">Tap to Flip</span>
+            </div>
+            <div class="cell-back">
+              <h3 class="cell-heading">Future &amp; Beyond</h3>
+              <p>To endless adventures, continuous growth, millions of laughs, and a lifetime filled with sweet moments together!</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Secret Surprise Gift Box Section -->
+    <section class="surprise-section reveal">
+      <h2 class="section-title">A Secret Surprise</h2>
+      <p class="section-subtitle">Tap the gift box below to unlock 4 special Love Coupons for Honey!</p>
+      <div class="section-divider"></div>
+
+      <div class="gift-card">
+        <div class="gift-icon-wrapper" id="gift-box">🎁</div>
+        <h3 style="font-family:'Playfair Display', serif; font-size:1.4rem; color:var(--honey-light); margin-bottom:0.4rem;">Tap Box to Open</h3>
+        <p style="color:var(--blush); font-size:0.9rem;">Specially redeemable anytime by Honey!</p>
+
+        <div class="coupons-grid" id="coupons-grid">
+          <div class="coupon-item">
+            <div class="coupon-emoji">🤗</div>
+            <div class="coupon-title">Unlimited Hugs</div>
+            <div class="coupon-desc">Valid for warm long hugs whenever you want</div>
+          </div>
+          <div class="coupon-item">
+            <div class="coupon-emoji">🍿</div>
+            <div class="coupon-title">Movie Pick</div>
+            <div class="coupon-desc">Honey picks whatever film or show we watch</div>
+          </div>
+          <div class="coupon-item">
+            <div class="coupon-emoji">🍰</div>
+            <div class="coupon-title">Late Night Treat</div>
+            <div class="coupon-desc">Free dessert or snack run anytime</div>
+          </div>
+          <div class="coupon-item">
+            <div class="coupon-emoji">✨</div>
+            <div class="coupon-title">One Free Wish</div>
+            <div class="coupon-desc">Granted with love by Allene</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Love Story Mini-Quiz Section -->
+    <section class="quiz-section reveal">
+      <h2 class="section-title">How Well Do You Know Us?</h2>
+      <p class="section-subtitle">A sweet little memory game just for fun</p>
+      <div class="section-divider"></div>
+
+      <div class="quiz-card">
+        <!-- Q1 -->
+        <div class="quiz-question">
+          <div class="quiz-question-title">1. What makes our monthsary so special?</div>
+          <div class="quiz-options">
+            <button class="quiz-opt" data-correct="true">Every single day spent with Honey! 💖</button>
+            <button class="quiz-opt" data-correct="false">Just another date on the calendar</button>
+          </div>
+        </div>
+
+        <!-- Q2 -->
+        <div class="quiz-question">
+          <div class="quiz-question-title">2. What is Honey's super power?</div>
+          <div class="quiz-options">
+            <button class="quiz-opt" data-correct="true">Making Allene smile no matter what ✨</button>
+            <button class="quiz-opt" data-correct="false">Flying to the moon</button>
+          </div>
+        </div>
+
+        <!-- Q3 -->
+        <div class="quiz-question">
+          <div class="quiz-question-title">3. How long will Allene love Honey?</div>
+          <div class="quiz-options">
+            <button class="quiz-opt" data-correct="true">Forever &amp; Always! ♾️</button>
+            <button class="quiz-opt" data-correct="false">Only for 5 months</button>
+          </div>
+        </div>
+
+        <div class="quiz-result" id="quiz-result">🏆 You passed with 100%! You have Allene's whole heart! 💖</div>
+      </div>
+    </section>
+
+    <!-- Gallery Section ("Moments We Kept") -->
+    <section class="gallery-section reveal">
+      <h2 class="section-title">Moments We Kept</h2>
+      <p class="section-subtitle">Upload your photos below — tap ✏️ to customize the exact label for each picture!</p>
+      <div class="section-divider"></div>
+
+      <div class="gallery-grid">
+        <!-- Frame 1 -->
+        <label class="frame frame-1 has-photo" style="background-image:url(photos/1.svg)">
+          <input type="file" accept="image/*" class="frame-input">
+          <span class="frame-plus">+</span>
+          <div class="frame-overlay"></div>
+          <div class="frame-caption-container">
+            <span class="frame-caption" contenteditable="true" data-index="1">our first photo</span>
+            <button class="caption-edit-btn" data-index="1" title="Edit label">✏️</button>
+          </div>
+        </label>
+
+        <!-- Frame 2 -->
+        <label class="frame frame-2 has-photo" style="background-image:url(photos/2.svg)">
+          <input type="file" accept="image/*" class="frame-input">
+          <span class="frame-plus">+</span>
+          <div class="frame-overlay"></div>
+          <div class="frame-caption-container">
+            <span class="frame-caption" contenteditable="true" data-index="2">the cozy coffee date</span>
+            <button class="caption-edit-btn" data-index="2" title="Edit label">✏️</button>
+          </div>
+        </label>
+
+        <!-- Frame 3 -->
+        <label class="frame frame-3 has-photo" style="background-image:url(photos/3.svg)">
+          <input type="file" accept="image/*" class="frame-input">
+          <span class="frame-plus">+</span>
+          <div class="frame-overlay"></div>
+          <div class="frame-caption-container">
+            <span class="frame-caption" contenteditable="true" data-index="3">under the night stars</span>
+            <button class="caption-edit-btn" data-index="3" title="Edit label">✏️</button>
+          </div>
+        </label>
+
+        <!-- Frame 4 -->
+        <label class="frame frame-4 has-photo" style="background-image:url(photos/4.svg)">
+          <input type="file" accept="image/*" class="frame-input">
+          <span class="frame-plus">+</span>
+          <div class="frame-overlay"></div>
+          <div class="frame-caption-container">
+            <span class="frame-caption" contenteditable="true" data-index="4">sweetest smile</span>
+            <button class="caption-edit-btn" data-index="4" title="Edit label">✏️</button>
+          </div>
+        </label>
+
+        <!-- Frame 5 -->
+        <label class="frame frame-5 has-photo" style="background-image:url(photos/5.svg)">
+          <input type="file" accept="image/*" class="frame-input">
+          <span class="frame-plus">+</span>
+          <div class="frame-overlay"></div>
+          <div class="frame-caption-container">
+            <span class="frame-caption" contenteditable="true" data-index="5">sunset walks together</span>
+            <button class="caption-edit-btn" data-index="5" title="Edit label">✏️</button>
+          </div>
+        </label>
+
+        <!-- Frame 6 -->
+        <label class="frame frame-6 has-photo" style="background-image:url(photos/6.svg)">
+          <input type="file" accept="image/*" class="frame-input">
+          <span class="frame-plus">+</span>
+          <div class="frame-overlay"></div>
+          <div class="frame-caption-container">
+            <span class="frame-caption" contenteditable="true" data-index="6">to many more months</span>
+            <button class="caption-edit-btn" data-index="6" title="Edit label">✏️</button>
+          </div>
+        </label>
+      </div>
+    </section>
+
+    <!-- Letter Section ("One Small Letter") -->
+    <section class="letter-section reveal">
+      <h2 class="section-title">One Small Letter</h2>
+      <p class="section-subtitle">Tap the sealed envelope to open</p>
+      <div class="section-divider"></div>
+
+      <div class="envelope-wrapper" id="envelope-wrapper">
+        <div class="envelope" id="envelope">
+          <div class="envelope-flap"></div>
+          <div class="envelope-seal" id="seal">A</div>
+          <div class="envelope-pocket">
+            <span class="envelope-hint">✨ Tap Seal to Open Letter ✨</span>
+          </div>
+        </div>
+
+        <div class="envelope-letter" id="letter">
+          <h3>Dearest Honey,</h3>
+          <p>Happy 5th Monthsary! It feels like just yesterday we started this journey, yet somehow every day with you has made my life richer, warmer, and so much sweeter.</p>
+          <p>These past 5 months have brought me some of my happiest moments. Thank you for your warmth, your kindness, your silly jokes, and for always being the honey to my heart.</p>
+          <p>No matter where time takes us, I want to keep creating memories, sharing coffee, laughing at random things, and holding your hand through every chapter.</p>
+          <p>Here's to us, to 5 wonderful months, and to many, many more to come.</p>
+          <div class="letter-signoff">With all my love,<br>Allene</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <p>Honey &amp; Allene <span class="footer-heart">♥</span> 5th Monthsary • August 24, 2026</p>
+    </footer>
+
+  </div>
+
+  <!-- Lightbox Modal for Photo Zoom -->
+  <div class="lightbox" id="lightbox-modal">
+    <div class="lightbox-content">
+      <button class="lightbox-close" id="lightbox-close">&times;</button>
+      <img src="" alt="Photo Preview" class="lightbox-img" id="lightbox-img">
+      <div class="lightbox-caption" id="lightbox-caption"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

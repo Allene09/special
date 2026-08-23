@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgPink4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#47102a" />
+      <stop offset="100%" stop-color="#83254e" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bgPink4)" />
+  <!-- Sparkles -->
+  <path d="M 200 70 Q 200 90 180 90 Q 200 90 200 110 Q 200 90 220 90 Q 200 90 200 70 Z" fill="#ffb3ce" />
+  <path d="M 120 140 Q 120 150 110 150 Q 120 150 120 160 Q 120 150 130 150 Q 120 150 120 140 Z" fill="#ff9ebb" />
+  <path d="M 280 130 Q 280 140 270 140 Q 280 140 280 150 Q 280 140 290 140 Q 280 140 280 130 Z" fill="#ffb3ce" />
+  <!-- Pink Heart -->
+  <path d="M 200 160 Q 200 135 175 135 Q 150 135 150 160 Q 150 190 200 225 Q 250 190 250 160 Q 250 135 225 135 Q 200 135 200 160 Z" fill="#ff6596" opacity="0.9" />
+  <path d="M 200 168 Q 200 148 180 148 Q 160 148 160 168 Q 160 190 200 215 Q 240 190 240 168 Q 240 148 220 148 Q 200 148 200 168 Z" fill="#ffb3ce" />
+  <text x="200" y="50" font-family="'Playfair Display', serif" font-size="20" fill="#fff0f5" text-anchor="middle" font-weight="bold">Sweetest Smile</text>
+</svg>
